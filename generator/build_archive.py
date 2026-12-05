@@ -76,8 +76,9 @@ html = f'''<!DOCTYPE html>
   #q::placeholder {{ color:var(--red-dim); }}
   .issues {{ display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:36px 26px; }}
   .issuecard {{ display:flex; flex-direction:column; text-decoration:none; }}
-  .issuecard img {{ width:100%; aspect-ratio:4/3; object-fit:cover; border:1px solid var(--red-line);
-                    filter:grayscale(14%) contrast(1.04); }}
+  /* Archive covers are orbs (EST, 2026-12-05): circle at full card width. Issue pages keep 4:3 rectangles. */
+  .issuecard img {{ width:100%; aspect-ratio:1/1; object-fit:cover; object-position:50% 42%; border-radius:50%;
+                    border:1px solid var(--red-line); filter:grayscale(14%) contrast(1.04); }}
   .issuecard .inum {{ font-size:20px; font-weight:700; color:var(--red); margin-top:12px; }}
   .issuecard .iweek {{ font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:10.5px; letter-spacing:1.6px;
                        text-transform:uppercase; color:var(--red-dim); margin-top:4px; }}
