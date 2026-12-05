@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Build the One Piece of MyMind archive (repo root index.html).
 Reads every issue-*/index.html, extracts metadata, writes a searchable archive page.
-Search activates automatically at 4+ issues; below that it shows a stub."""
-import json, os, re, sys
+Search activates automatically at 4+ issues; below that it shows a stub.
+Search matches issue numbers, weeks and theme names (shows the issue card) and
+piece titles and descriptions (lists each piece with a link to its issue)."""
+import html as htmlmod, json, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent   # generator/ lives in repo root
 SEARCH_AT = 4
+# strip tags first, then turn HTML entities (&quot; &amp; ...) back into their characters
+strip = lambda s: re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", "", s))).strip()
 
 issues = []
 for d in sorted(ROOT.glob("issue-*")):
@@ -16,20 +20,19 @@ for d in sorted(ROOT.glob("issue-*")):
     html = idx.read_text(encoding="utf-8")
     n = int(d.name.split("-")[1])
     kick = re.search(r'<p class="kicker">(.*?)</p>', html, re.S)
-    kicker = re.sub(r"<[^>]+>", "", kick.group(1)).replace("&nbsp;", " ").strip() if kick else ""
+    kicker = strip(kick.group(1)).replace("\xa0", " ") if kick else ""
     week = re.search(r"Week of (.*?)(?:\s*·|\s*</)", kicker, re.S)
     week = week.group(1).strip() if week else kicker
-    themes = [re.sub(r"<[^>]+>", "", m) for m in re.findall(r"<h2>([^<]+)</h2>", html)]
+    themes = [strip(m) for m in re.findall(r"<h2>([^<]+)</h2>", html)]
     themes = [t for t in themes if t not in ("The reading",)]
     img = re.search(r'src="(assets/[^"]+)"', html)
     cover = f"{d.name}/{img.group(1)}" if img else ""
     cards = re.findall(r'<a class="t"[^>]*>(.*?)</a><span class="s">(.*?)</span>', html, re.S)
-    strip = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s)).strip()
     issues.append(dict(n=n, url=f"{d.name}/", week=week, themes=themes, cover=cover,
                        cards=[dict(t=strip(t), s=strip(s)) for t, s in cards]))
 
 issues.sort(key=lambda i: i["n"])
-data = json.dumps(issues, ensure_ascii=False)
+data = json.dumps(issues, ensure_ascii=False).replace("</", "<\\/")   # keep "</script>" out of the data
 count = len(issues)
 search_on = count >= SEARCH_AT
 
@@ -44,6 +47,10 @@ def issue_card(i):
 stub = (f'<input id="q" type="text" disabled placeholder="Search arrives at Issue {SEARCH_AT} — '
         f'{count} of {SEARCH_AT} issues so far">')
 live = '<input id="q" type="text" placeholder="Search issues, themes, and cards">'
+
+# Search JS lives in its own file (one escaping layer only); __DATA__ is swapped for the issues JSON.
+script = ('<script>\n' + (Path(__file__).parent / 'archive_search.js').read_text(encoding='utf-8') + '\n</script>')
+script = script.replace('__DATA__', data)
 
 html = f'''<!DOCTYPE html>
 <html lang="en">
@@ -76,6 +83,18 @@ html = f'''<!DOCTYPE html>
                        text-transform:uppercase; color:var(--red-dim); margin-top:4px; }}
   .issuecard .ithemes {{ font-size:13.5px; color:var(--red-deep); margin-top:8px; }}
   .noresults {{ display:none; margin-top:8px; color:var(--red-deep); font-style:italic; }}
+  #results .count {{ font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:11px; letter-spacing:2px;
+                    text-transform:uppercase; color:var(--red-dim); margin:0 0 16px; }}
+  #results .issues {{ margin-bottom:30px; }}
+  .hit {{ display:block; text-decoration:none; padding:14px 0; border-top:1px solid var(--red-line); }}
+  .hit:last-of-type {{ border-bottom:1px solid var(--red-line); }}
+  .hit .hissue {{ display:block; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:10.5px; letter-spacing:1.6px;
+                 text-transform:uppercase; color:var(--red-dim); }}
+  .hit .ht {{ display:block; font-size:18px; font-weight:700; color:var(--red); margin-top:4px; }}
+  .hit .hs {{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+              font-size:14px; color:var(--red-deep); margin-top:4px; }}
+  .hit:hover .ht {{ text-decoration:underline; }}
+  mark {{ background:var(--red); color:#000; padding:0 2px; }}
   footer {{ margin-top:90px; border-top:1px solid var(--red-line); padding-top:18px;
             font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:12px; color:var(--red-dim); }}
   ::selection {{ background:var(--red); color:#000; }}
@@ -89,32 +108,14 @@ html = f'''<!DOCTYPE html>
     <p class="deck">Every issue of the weekly zine built from your MyMind saves.</p>
   </header>
   <div class="searchbar">{live if search_on else stub}</div>
+  <div id="results"></div>
   <div class="issues" id="issues">
     {"".join(issue_card(i) for i in issues)}
   </div>
-  <p class="noresults" id="noresults">Nothing matches that.</p>
-  <footer>Weekly issues are added as they ship. Search activates at Issue {SEARCH_AT}.</footer>
+  <p class="noresults" id="noresults">Nothing matches that. Try one word, or an issue number like "issue 3".</p>
+  <footer>Weekly issues are added as they ship.{'' if search_on else f' Search arrives at Issue {SEARCH_AT}.'}</footer>
 </div>
-<script>
-const ISSUES = {data};
-const q = document.getElementById('q');
-if (q && !q.disabled) {{
-  q.addEventListener('input', () => {{
-    const query = q.value.trim().toLowerCase();
-    let any = false;
-    document.querySelectorAll('.issuecard').forEach((el, idx) => {{
-      const i = ISSUES[idx];
-      if (!query) {{ el.style.display = ''; return; }}
-      const hay = (i.week + ' ' + i.themes.join(' ') + ' ' +
-        i.cards.map(c => c.t + ' ' + c.s).join(' ')).toLowerCase();
-      const hit = hay.includes(query);
-      el.style.display = hit ? '' : 'none';
-      if (hit) any = true;
-    }});
-    document.getElementById('noresults').style.display = any ? 'none' : 'block';
-  }});
-}}
-</script>
+{script}
 </body>
 </html>'''
 (ROOT / "index.html").write_text(html, encoding="utf-8")

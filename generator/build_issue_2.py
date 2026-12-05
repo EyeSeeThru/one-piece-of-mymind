@@ -378,7 +378,7 @@ html = f'''<!DOCTYPE html>
   <footer>
     Built from {len(objs)} MyMind saves for the week &nbsp;·&nbsp; {pics} pictures and {textcards} text entries across six picture
     themes and four reading stories, {placed} saves placed &nbsp;·&nbsp; pictures come from MyMind's own stored images, each page's
-    own preview, and same-vibe saves from earlier months &nbsp;·&nbsp; <a href="/" style="color:var(--red-dim)">Issue 1</a> lives here too.
+    own preview, and same-vibe saves from earlier months &nbsp;·&nbsp; <a href="../" style="color:var(--red-dim)">Issue 1</a> lives here too.
   </footer>
 </div>
 </body>
