@@ -1,0 +1,1000 @@
+{
+ "pictures": [
+  {
+   "title": "Black women in front of the camera, 1966 to now",
+   "items": [
+    {
+     "id": "00000001To00O4mm9UkfHq",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O4mm9UkfHq_x1.jpg",
+      "media/00000001To00O4mm9UkfHq_x2.jpg",
+      "media/00000001To00O4mm9UkfHq_x3.jpg",
+      "media/00000001To00O4mm9UkfHq_x4.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O56zB3N6Wk",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O56zB3N6Wk_x1.jpg",
+      "media/00000001To00O56zB3N6Wk_x2.jpg"
+     ],
+     "note": "The card shows two of the post's pictures."
+    },
+    {
+     "id": "00000001To00O3bzHks6zK",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O3bzHks6zK_x1.jpg",
+      "media/00000001To00O3bzHks6zK_x2.jpg"
+     ],
+     "note": "The card shows two of the four pictures."
+    },
+    {
+     "id": "00000001To00O41CtCbfGM",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O41CtCbfGM_x1.jpg",
+      "media/00000001To00O41CtCbfGM_x2.jpg"
+     ],
+     "note": "The card shows two of the four pictures."
+    },
+    {
+     "id": "00000001To00O4PwRZdPwI",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O4PwRZdPwI.webp"
+     ],
+     "crop": "cover"
+    },
+    {
+     "id": "00000001To00O56zCsgZAk",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O56zCsgZAk_x1.jpg",
+      "media/00000001To00O56zCsgZAk_x3.jpg"
+     ],
+     "note": "The card shows the first and third of three pictures."
+    },
+    {
+     "id": "00000001To00O56S30pLkk",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O56S30pLkk_x1.jpg",
+      "media/00000001To00O56S30pLkk_x2.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O56S40VqTe",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O56S40VqTe_x1.jpg",
+      "media/00000001To00O56S40VqTe_x2.jpg"
+     ],
+     "note": "The post has four pictures; the card shows the first two."
+    }
+   ]
+  },
+  {
+   "title": "At the kitchen table: Black life, unposed",
+   "items": [
+    {
+     "id": "00000001To00O2k75UThjW",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O2k75UThjW.webp"
+     ],
+     "crop": "cover"
+    },
+    {
+     "id": "00000001To00O35YfSlqpO",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O35YfSlqpO.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O2oGSG4qm4",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O2oGSG4qm4_x1.jpg",
+      "media/00000001To00O2oGSG4qm4_x2.jpg",
+      "media/00000001To00O2oGSG4qm4_x3.jpg",
+      "media/00000001To00O2oGSG4qm4_x4.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O564ATv4Fa",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O564ATv4Fa.webp"
+     ],
+     "crop": "cover"
+    },
+    {
+     "id": "00000001To00O2n12NPsre",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O2n12NPsre_x1.jpg",
+      "media/00000001To00O2n12NPsre_x2.jpg",
+      "media/00000001To00O2n12NPsre_x3.jpg",
+      "media/00000001To00O2n12NPsre_x4.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rooms, and the details inside them",
+   "items": [
+    {
+     "id": "00000001To00O56zI7pCDe",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O56zI7pCDe_x1.jpg",
+      "media/00000001To00O56zI7pCDe_x2.jpg",
+      "media/00000001To00O56zI7pCDe_x3.jpg",
+      "media/00000001To00O56zI7pCDe_x4.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O3sqQlkVqw",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O3sqQlkVqw.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O2URqhSWMo",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O2URqhSWMo.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O56AyjogPS",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O56AyjogPS_x2.jpg",
+      "media/00000001To00O56AyjogPS_x3.jpg",
+      "media/00000001To00O56AyjogPS_x4.jpg"
+     ],
+     "note": "The post has ten pictures; the card shows three of the rooms."
+    },
+    {
+     "id": "00000001To00O4kTCeX5ok",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O4kTCeX5ok.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O4CTsGJV2E",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O4CTsGJV2E.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O55IJPdQ6k",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55IJPdQ6k.webp"
+     ],
+     "crop": "cover"
+    },
+    {
+     "id": "00000001To00O56zyuN3S8",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56zyuN3S8.webp"
+     ],
+     "crop": "cover"
+    },
+    {
+     "id": "00000001To00O56993rgOI",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56993rgOI.webp"
+     ],
+     "crop": "cover"
+    }
+   ]
+  },
+  {
+   "title": "Thread, paper and cloth",
+   "items": [
+    {
+     "id": "00000001To00O2tNQfWqdi",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O2tNQfWqdi.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O54mRd3kxq",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O54mRd3kxq_x1.jpg",
+      "media/00000001To00O54mRd3kxq_x2.jpg",
+      "media/00000001To00O54mRd3kxq_x3.jpg",
+      "media/00000001To00O54mRd3kxq_x4.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O567DItlRu",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O567DItlRu_x1.jpg"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O3K2Qbtkc0",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O3K2Qbtkc0_x1.jpg",
+      "media/00000001To00O3K2Qbtkc0_x2.jpg",
+      "media/00000001To00O3K2Qbtkc0_x3.jpg",
+      "media/00000001To00O3K2Qbtkc0_x4.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O56yuUa400",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O56yuUa400_x1.jpg",
+      "media/00000001To00O56yuUa400_x2.jpg",
+      "media/00000001To00O56yuUa400_x3.jpg",
+      "media/00000001To00O56yuUa400_x4.jpg"
+     ],
+     "note": "Each coat is shown with its decorated inner side out."
+    },
+    {
+     "id": "00000001To00O53qSI5TSU",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O53qSI5TSU.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O53qSTmuDm",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O53qSTmuDm.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O4rYjOxXEI",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O4rYjOxXEI_x1.jpg"
+     ],
+     "crop": "cover"
+    },
+    {
+     "id": "00000001To00O54zB5DOoM",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54zB5DOoM.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "People in impossible situations",
+   "items": [
+    {
+     "id": "00000001To00O54otjHsm4",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54otjHsm4_blob.jpg"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O4qtty0RuE",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O4qtty0RuE.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O3eqG86rJu",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O3eqG86rJu.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55G01rtdK",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55G01rtdK_blob.jpg"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O4S130MFkA",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O4S130MFkA.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O55SOmk7i8",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55SOmk7i8.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O3KssqKk8g",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O3KssqKk8g.webp"
+     ],
+     "crop": "fit"
+    }
+   ]
+  },
+  {
+   "title": "Faces and hands on small things",
+   "items": [
+    {
+     "id": "00000001To00O55ST1ctvW",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55ST1ctvW.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O3tvXfOomc",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O3tvXfOomc.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O54UfVGHcc",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54UfVGHcc.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O3uoi9LV16",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O3uoi9LV16.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O55ha7EJLW",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55ha7EJLW.webp"
+     ],
+     "crop": "cover"
+    },
+    {
+     "id": "00000001To00O4sIc0PK9O",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O4sIc0PK9O.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O41mbDuCGs",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O41mbDuCGs_x1.jpg"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O56BFBKSha",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56BFBKSha.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O42zjhkYSI",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O42zjhkYSI.webp"
+     ],
+     "crop": "fit"
+    }
+   ]
+  },
+  {
+   "title": "Charts that name things",
+   "items": [
+    {
+     "id": "00000001To00O56Awdpmvu",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O56Awdpmvu_x1.jpg",
+      "media/00000001To00O56Awdpmvu_x3.jpg"
+     ],
+     "note": "The post shows three charts; the card shows the first and the third."
+    },
+    {
+     "id": "00000001To00O3hV09Pgcw",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O3hV09Pgcw.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O3maOvvRoA",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O3maOvvRoA.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O564OQoLJu",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O564OQoLJu.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O4nazu9pmg",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O4nazu9pmg.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O54Uj9v42Y",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54Uj9v42Y.webp"
+     ]
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Black history, kept and shown",
+   "items": [
+    {
+     "id": "00000001To00O54xm6oqTC",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54xm6oqTC.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O54z17b6BW",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54z17b6BW.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55SN3bNmM",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55SN3bNmM_i1.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O56zBqW2oU",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56zBqW2oU_x1.jpg"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O56yZwLdi8",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56yZwLdi8.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56TV8J4SA",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56TV8J4SA_og.jpg",
+      "media/00000001To00O56TV8J4SA.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O54C4ib5cY",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54C4ib5cY.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What 2026 looked like: the year-end lists",
+   "items": [
+    {
+     "id": "00000001To00O55HPiqIpi",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55HPiqIpi.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55HUqOkdW",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55HUqOkdW.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55HUDJ4DS",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55HUDJ4DS.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55HUK53sQ",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55HUK53sQ.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55HUNzWN2",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55HUNzWN2.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56TU0M7M4",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56TU0M7M4.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56xScz2Ew",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56xScz2Ew.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55SPQpreo",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55SPQpreo.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pushing back on the machines",
+   "items": [
+    {
+     "id": "00000001To00O565Og8uME",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O565Og8uME.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56zMmpNN6",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56zMmpNN6.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55JRl9czK",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55JRl9czK.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O565Ph9j8s",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O565Ph9j8s.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56xPjahoI",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56xPjahoI.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55jJ39t04",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55jJ39t04.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O568Kmczde",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O568Kmczde.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Big models on small machines",
+   "items": [
+    {
+     "id": "00000001To00O54xor3bNu",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54xor3bNu_x1.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O55jYX4Ooo",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55jYX4Ooo.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O567oEjFzW",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O567oEjFzW.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55wyrTBlu",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55wyrTBlu.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tools for agents, this week",
+   "items": [
+    {
+     "id": "00000001To00O55wcE8kPm",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55wcE8kPm.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O54An9qN5C",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54An9qN5C.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55Idj2yXK",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55Idj2yXK.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O569VSa2ME",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O569VSa2ME_og.jpg",
+      "media/00000001To00O569VSa2ME.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Art outside the gallery",
+   "items": [
+    {
+     "id": "00000001To00O56xIxibaE",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56xIxibaE.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O565Q3wSSA",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O565Q3wSSA.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O568LCQTKw",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O568LCQTKw.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56xuxXnJ6",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56xuxXnJ6.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lives of artists",
+   "items": [
+    {
+     "id": "00000001To00O56UpqDQAM",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56UpqDQAM.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56TvXcEOk",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56TvXcEOk.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55JTdtImQ",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55JTdtImQ.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55HXWpiVO",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55HXWpiVO.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56yrfw3g4",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56yrfw3g4.webp"
+     ],
+     "crop": "cover",
+     "anchor": 0.0
+    }
+   ]
+  },
+  {
+   "title": "The art world, by the numbers",
+   "items": [
+    {
+     "id": "00000001To00O568LVZ2da",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O568LVZ2da.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56xRPx7Wg",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56xRPx7Wg.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O568QApXO0",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O568QApXO0.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56xqPt66I",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56xqPt66I.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56xJPijmw",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56xJPijmw_og.jpg",
+      "media/00000001To00O56xJPijmw.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56UfvGiRy",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56UfvGiRy.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Houses, and other things you can build",
+   "items": [
+    {
+     "id": "00000001To00O54X8iATmg",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54X8iATmg.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O568zECszC",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O568zECszC.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56xSv4gH6",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56xSv4gH6.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56TLZ6CVq",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56TLZ6CVq.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55I1pmJNK",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55I1pmJNK.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56THbTrhu",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56THbTrhu.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56U03RnS8",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56U03RnS8.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Designers looking back",
+   "items": [
+    {
+     "id": "00000001To00O55za3DYBy",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55za3DYBy_i1.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O54MGzww2k",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54MGzww2k_i1.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O54UgZzhFm",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54UgZzhFm.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O565T4Ijeg",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O565T4Ijeg.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Guides to what's online",
+   "items": [
+    {
+     "id": "00000001To00O56xxnXrfW",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56xxnXrfW_og.jpg",
+      "media/00000001To00O56xxnXrfW.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O54HeXBsFq",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O54HeXBsFq_i1.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O55z7W9zEc",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55z7W9zEc.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55z8Qfhba",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55z8Qfhba.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Odd corners",
+   "items": [
+    {
+     "id": "00000001To00O55HZ2aCFa",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55HZ2aCFa.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O56U8x7Xy0",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O56U8x7Xy0.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O55JThvxiE",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O55JThvxiE_yt1_maxresdefault.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O568sP9LfW",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O568sP9LfW_og.jpg",
+      "media/00000001To00O568sP9LfW.webp"
+     ]
+    }
+   ]
+  }
+ ],
+ "top": 0
+}
