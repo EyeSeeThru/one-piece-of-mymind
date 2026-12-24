@@ -33,6 +33,9 @@ for d in $issues; do
   # images must be local (privacy: no hotlinks)
   grep -oE '<img[^>]+src="http[^"]+"' "$html" | head -1 | grep -q . && note "$d: hotlinked <img> found (images must be local)"
 
+  # privacy: no MyMind object links (EST decision 2026-12-24 — removed from all published issues)
+  grep -q 'access.mymind.com' "$html" && note "$d: MyMind object link found (strip it)"
+
   # issue numbering: dir name matches <title> issue number if present
   n=$(echo "$d" | sed 's/issue-//;s/\/\/$//;s/\/$//')
   grep -q "Issue $n" "$html" || note "$d: 'Issue $n' not found in page text/title"

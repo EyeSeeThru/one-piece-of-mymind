@@ -43,3 +43,6 @@ parties), and no personal MyMind credentials in the repo.
    excluded-tag names appear in published HTML?
 4. Issue 1 has no per-issue builder in `generator/` (builders start at issue
    2) — how was issue 1 produced, and was the tag filter applied to it?
+
+## Resolved
+- MyMind object-ID links (access.mymind.com/everything#...) removed from all published issues 2026-12-24; verify.sh now fails if any reappear.
