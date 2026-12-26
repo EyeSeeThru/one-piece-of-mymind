@@ -25,7 +25,9 @@ for d in sorted(ROOT.glob("issue-*")):
     week = week.group(1).strip() if week else kicker
     themes = [strip(m) for m in re.findall(r"<h2>([^<]+)</h2>", html)]
     themes = [t for t in themes if t not in ("The reading",)]
-    img = re.search(r'src="(assets/[^"]+)"', html)
+    # an issue marks its cover with data-cover on a card; without the mark, the first picture in the issue is the cover
+    img = (re.search(r'<figure[^>]*data-cover="1"[^>]*>\s*<img src="(assets/[^"]+)"', html)
+           or re.search(r'src="(assets/[^"]+)"', html))
     cover = f"{d.name}/{img.group(1)}" if img else ""
     cards = re.findall(r'<a class="t"[^>]*>(.*?)</a><span class="s">(.*?)</span>', html, re.S)
     issues.append(dict(n=n, url=f"{d.name}/", week=week, themes=themes, cover=cover,

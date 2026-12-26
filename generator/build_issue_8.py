@@ -4,10 +4,12 @@
 
 Writes issue-8/index.html and issue-8/assets/ inside the repo (the site serves them from there). No PDF, no vault copy.
 
-Inputs (scratch/opom-issue8): eligible.json (the week after tag exclusions and URL dedupe), vibe_candidates.json plus
-companions_media.json (earlier-week objects pulled in beside this week's pictures, via the same-vibe search), media/ (the
-resolved pictures), and in the repo: generator/issue8_selection.json (sections, members by object id, how each card is
-composed) and generator/issue8_intros.json (section intros). Edit per issue: WEEK and the input paths.
+Inputs (scratch/opom-issue8): eligible.json (the week after tag exclusions and URL dedupe) and media/ (the resolved pictures), and in the repo:
+generator/issue8_selection.json (sections, members by object id, how each card is composed, and the cover) and
+generator/issue8_intros.json (section intros). Edit per issue: WEEK and the input paths.
+Only the week's own saves are placed (EST, 2026-12-26: no earlier-week companions). Uploaded documents and PDFs are
+excluded before curation, as are screenshots of pages with no link; an uploaded picture may stay because the picture
+itself is the item (EST, 2026-12-26).
 Every card is composed to 4:3 first: a plain center crop for near-4:3 pictures, the whole picture on the page's black for
 wide, square or portrait ones, and one card for a multi-photo post (a row of two or three, or a 2x2 of four).
 Cards never link to access.mymind.com: an item with no source URL renders a title without a link.
@@ -33,19 +35,39 @@ BAD_TAGS = {"private", "noshare", "mine", "nsfw"}
 def flagged(o):
     return bool({str((x.get("name") if isinstance(x, dict) else x) or "").lower() for x in (o.get("tags") or [])} & BAD_TAGS)
 
-week = [o for o in json.load(open(WORK / "eligible.json")) if not flagged(o)]
+week_all = [o for o in json.load(open(WORK / "eligible.json")) if not flagged(o)]
+
+def otype(o):
+    m = o.get("mainEntity")
+    return (m.get("@type") if isinstance(m, dict) else None) or o.get("@type") or ""
+
+def not_placeable(o):
+    """An uploaded document or PDF, or a screenshot of a page nobody can open, is excluded before curation
+    (EST, 2026-12-26). An uploaded picture is different: the picture itself is the item, so it may stay."""
+    t = otype(o)
+    has_link = bool((o.get("source") or {}).get("url"))
+    # an uploaded PDF or paper has no link; a document saved from the web keeps its link and may be placed
+    if t == "Document" and not has_link:
+        return "uploaded document"
+    if t == "Screenshot" and not has_link:
+        return "screenshot without a link"
+    return ""
+
+week, excluded_kind = [], {}
+for o in week_all:
+    why = not_placeable(o)
+    if why:
+        excluded_kind[o["id"]] = why
+    else:
+        week.append(o)
 week_ids = {o["id"] for o in week}
 sel = json.load(open(REPO / "generator" / f"issue{N}_selection.json"))
 INTROS = json.load(open(REPO / "generator" / f"issue{N}_intros.json"))
-# earlier-week companions: every selected id that is not from this week, pulled from the same-vibe candidate pool
-pool = {}
-for rec in json.load(open(WORK / "vibe_candidates.json")).values():
-    for o in rec["cands"]:
-        pool[o["id"]] = o
-listed = {c["id"] for s in sel["pictures"] for c in s["items"]}
-companions = {oid: pool[oid] for oid in listed if oid not in week_ids and not flagged(pool[oid])}
-assert all(oid in pool for oid in listed if oid not in week_ids), "a companion id is missing from the candidate pool"
-objs = week + list(companions.values())
+COVER = sel.get("cover", "")
+listed = {c["id"] for s in sel["pictures"] + sel["stories"] for c in s["items"]}
+# only the week's own saves are placed: a selected id from outside the window is a build error, not a companion
+assert listed <= week_ids, "selected ids that are not this week's eligible saves: %s" % sorted(listed - week_ids)
+objs = week
 by_id = {o["id"]: o for o in objs}
 
 def esc(s): return htmlmod.escape(s or "", quote=True)
@@ -62,7 +84,6 @@ def trim(s, n=220):
 
 # captions for items whose MyMind summary is empty, generic, or not in English
 BLURB = {
-    "Product page for A Handful of Tuesday": "A fictional museum shop's product page: a glass jar of Tuesday, nineteen dollars.",
     "Pack Of Pups - A Sized Down Qwen4-35B": "Sam Witteveen tests a cut-down Qwen4-35B built to run in 8 GB of memory.",
     "Impressions of an Alicja Kwade Exhibition with Rocks and Mirrors": "A visitor to an Alicja Kwade exhibition singles out one work with rocks and mirrors.",
     "A Top 10 Book List for 2026": "A reel counting down a top ten of new books for 2026.",
@@ -182,7 +203,9 @@ def card_html(c, img):
         dom = "mymind"
     img_tag = f'<img src="{img}" alt="" loading="lazy">' if img else ""
     cls = "card" + ("" if img else " noimg")
-    return (f'<figure class="{cls}">{img_tag}<div class="cap">{t}'
+    # the archive reads this mark for the issue's cover; without it, the first picture in the issue is the cover
+    cover_attr = ' data-cover="1"' if c["id"] == COVER else ""
+    return (f'<figure class="{cls}"{cover_attr}>{img_tag}<div class="cap">{t}'
             f'<span class="s">{esc(summ)}</span><span class="d">{esc(dom)}</span></div></figure>')
 
 # ---- render -------------------------------------------------------------------------------
@@ -200,11 +223,14 @@ for s_ in PICTURE_SECTIONS + STORIES:
 
 # id -> title verification: READ THIS before trusting the build
 print("=== id→title verification ===")
+for oid, why in sorted(excluded_kind.items()):
+    t = next((o.get("title", "") for o in week_all if o["id"] == oid), "")
+    print("   EXCLUDED (%s): %s" % (why, re.sub(r"\s+", " ", t)[:70]))
 for title, items, *_ in PICTURE_SECTIONS + STORIES:
     print(f"[{title}]")
     for c in items:
         o = by_id.get(c["id"])
-        print("   ", "OK " if o else "MISSING ", c["id"][-8:], ("EARLIER " if c["id"] in companions else "") + (clean(o.get("title"))[:66] if o else "NOT IN WEEK"),
+        print("   ", "OK " if o else "MISSING ", c["id"][-8:], (clean(o.get("title"))[:66] if o else "NOT IN WEEK"),
               "| card:", " ".join(f"{Image.open(WORK / r).size}" for r in c["src"]))
 
 ASSETS.mkdir(parents=True, exist_ok=True)
@@ -248,8 +274,6 @@ for i, (title, items, top) in enumerate(STORIES):
     stories_html.append(h); n_read += n
 
 placed = len(used)
-n_week = sum(1 for oid in used if oid not in companions)
-n_earlier = placed - n_week
 html = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -317,7 +341,7 @@ html = f'''<!DOCTYPE html>
   </section>
 
   <footer>
-    Built from {len(week)} MyMind saves for the week, with {n_earlier} earlier saves pulled in beside this week's pictures &nbsp;·&nbsp; {pics} pictures and {textcards} text entries across {WORDS[len(PICTURE_SECTIONS)]} picture
+    Built from {len(week)} MyMind saves for the week &nbsp;·&nbsp; {pics} pictures and {textcards} text entries across {WORDS[len(PICTURE_SECTIONS)]} picture
     themes and {WORDS[len(STORIES)]} reading stories, {placed} saves placed &nbsp;·&nbsp; pictures come from MyMind's own stored images and each page's
     own preview &nbsp;·&nbsp; <a href="../" style="color:var(--red-dim)">the archive</a> holds every issue.
   </footer>
@@ -328,4 +352,4 @@ html = f'''<!DOCTYPE html>
 assert "access.mymind.com" not in html
 HTML_PATH.write_text(html, encoding="utf-8")
 print(f"\nHTML written: {HTML_PATH} ({HTML_PATH.stat().st_size} bytes)")
-print(f"pictures: {pics} | text entries: {textcards} | placed: {placed} ({n_week} this week, {n_earlier} earlier) of {len(week)} | picture themes: {len(PICTURE_SECTIONS)} ({n_pic}) | reading stories: {len(STORIES)} ({n_read})")
+print(f"pictures: {pics} | text entries: {textcards} | placed: {placed} of {len(week)} eligible saves, all from this week ({len(excluded_kind)} excluded as documents or linkless screenshots) | picture themes: {len(PICTURE_SECTIONS)} ({n_pic}) | reading stories: {len(STORIES)} ({n_read})")
