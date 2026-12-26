@@ -433,34 +433,6 @@
    "title": "AI writes the code",
    "items": [
     {
-     "id": "00000001To00O57RXoipGw",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O57RXoipGw.webp"
-     ]
-    },
-    {
-     "id": "00000001To00O57HNZG4SY",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O57HNZG4SY.webp"
-     ]
-    },
-    {
-     "id": "00000001To00O57jyNI9So",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O57jyNI9So.webp"
-     ]
-    },
-    {
-     "id": "00000001To00O57GryiKS4",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O57GryiKS4.webp"
-     ]
-    },
-    {
      "id": "00000001To00O57AjAPuMw",
      "layout": "single",
      "src": [
@@ -472,27 +444,6 @@
   {
    "title": "Big models on small machines",
    "items": [
-    {
-     "id": "00000001To00O57FXqcwog",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O57FXqcwog.webp"
-     ]
-    },
-    {
-     "id": "00000001To00O589tJXxZu",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O589tJXxZu.webp"
-     ]
-    },
-    {
-     "id": "00000001To00O58z2aATle",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O58z2aATle.webp"
-     ]
-    },
     {
      "id": "00000001To00O59i7Vlviw",
      "layout": "single",
@@ -512,34 +463,6 @@
   {
    "title": "Black artists and histories, named this week",
    "items": [
-    {
-     "id": "00000001To00O59KUFtwEE",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O59KUFtwEE_ig.jpg"
-     ]
-    },
-    {
-     "id": "00000001To00O59P5VlJ7i",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O59P5VlJ7i_ig.jpg"
-     ]
-    },
-    {
-     "id": "00000001To00O58BkH8M4o",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O58BkH8M4o_ig.jpg"
-     ]
-    },
-    {
-     "id": "00000001To00O58KjnGYIE",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O58KjnGYIE_ig.jpg"
-     ]
-    },
     {
      "id": "00000001To00O58VUvjnxe",
      "layout": "single",
@@ -580,6 +503,161 @@
      "layout": "single",
      "src": [
       "media/00000001To00O58zKI3fcQ.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Guides to what's online",
+   "items": [
+    {
+     "id": "00000001To00O58oxkVpdu",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O58oxkVpdu_og.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Art where you find it",
+   "items": [
+    {
+     "id": "00000001To00O59fULtYQM",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59fULtYQM_th_frame.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O59wbT7gPe",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59wbT7gPe_pdf1.jpg"
+     ],
+     "crop": "cover",
+     "anchor": 0.5
+    },
+    {
+     "id": "00000001To00O581yvdFZe",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O581yvdFZe_blob.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Odd corners",
+   "items": [
+    {
+     "id": "00000001To00O59ipzXqGQ",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59ipzXqGQ.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O58BanuchO",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O58BanuchO_ig.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "top": 0,
+ "cover": "00000001To00O58oHjoFq0",
+ "watching": [
+  {
+   "title": "AI writes the code",
+   "items": [
+    {
+     "id": "00000001To00O57RXoipGw",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O57RXoipGw.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O57HNZG4SY",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O57HNZG4SY.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O57jyNI9So",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O57jyNI9So.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O57GryiKS4",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O57GryiKS4.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Big models on small machines",
+   "items": [
+    {
+     "id": "00000001To00O57FXqcwog",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O57FXqcwog.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O589tJXxZu",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O589tJXxZu.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O58z2aATle",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O58z2aATle.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Black artists and histories, named this week",
+   "items": [
+    {
+     "id": "00000001To00O59KUFtwEE",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59KUFtwEE_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O59P5VlJ7i",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59P5VlJ7i_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O58BkH8M4o",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O58BkH8M4o_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O58KjnGYIE",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O58KjnGYIE_ig.jpg"
      ]
     }
    ]
@@ -654,13 +732,6 @@
      "src": [
       "media/00000001To00O59wR8Phcc_ig.jpg"
      ]
-    },
-    {
-     "id": "00000001To00O58oxkVpdu",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O58oxkVpdu_og.jpg"
-     ]
     }
    ]
   },
@@ -675,33 +746,10 @@
      ]
     },
     {
-     "id": "00000001To00O59fULtYQM",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O59fULtYQM_th_frame.jpg"
-     ]
-    },
-    {
      "id": "00000001To00O59wLkPV3q",
      "layout": "single",
      "src": [
       "media/00000001To00O59wLkPV3q_ig.jpg"
-     ]
-    },
-    {
-     "id": "00000001To00O59wbT7gPe",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O59wbT7gPe_pdf1.jpg"
-     ],
-     "crop": "cover",
-     "anchor": 0.5
-    },
-    {
-     "id": "00000001To00O581yvdFZe",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O581yvdFZe_blob.jpg"
      ]
     }
    ]
@@ -731,24 +779,10 @@
      ]
     },
     {
-     "id": "00000001To00O59ipzXqGQ",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O59ipzXqGQ.webp"
-     ]
-    },
-    {
      "id": "00000001To00O58Km6NvsA",
      "layout": "single",
      "src": [
       "media/00000001To00O58Km6NvsA_ig.jpg"
-     ]
-    },
-    {
-     "id": "00000001To00O58BanuchO",
-     "layout": "single",
-     "src": [
-      "media/00000001To00O58BanuchO_ig.jpg"
      ]
     },
     {
@@ -760,7 +794,5 @@
     }
    ]
   }
- ],
- "top": 0,
- "cover": "00000001To00O58oHjoFq0"
+ ]
 }

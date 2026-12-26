@@ -9,7 +9,9 @@ generator/issue8_selection.json (sections, members by object id, how each card i
 generator/issue8_intros.json (section intros). Edit per issue: WEEK and the input paths.
 Only the week's own saves are placed (EST, 2026-12-26: no earlier-week companions). Uploaded documents and PDFs are
 excluded before curation, as are screenshots of pages with no link; an uploaded picture may stay because the picture
-itself is the item (EST, 2026-12-26).
+itself is the item (EST, 2026-12-26). A video is watched, not read (EST, 2026-12-26): reading stories hold written items
+only (articles, pages, posts, documents) and videos (YouTube, Instagram reels) go in their own watching stories; the
+builder asserts the split.
 Every card is composed to 4:3 first: a plain center crop for near-4:3 pictures, the whole picture on the page's black for
 wide, square or portrait ones, and one card for a multi-photo post (a row of two or three, or a 2x2 of four).
 Cards never link to access.mymind.com: an item with no source URL renders a title without a link.
@@ -215,18 +217,32 @@ ORD = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "
 
 PICTURE_SECTIONS = [(s["title"], s["items"]) for s in sel["pictures"]]
 STORIES = [(s["title"], s["items"], i == sel["top"]) for i, s in enumerate(sel["stories"])]
+WATCHING = [(s["title"], s["items"]) for s in sel.get("watching", [])]
 
-all_ids = [c["id"] for s in PICTURE_SECTIONS + STORIES for c in s[1]]
+# a video is watched, not read (EST, 2026-12-26): reading stories hold written items only and watching stories hold
+# videos only. The split is enforced here so a video can never be placed in the reading section again.
+VIDEO_TYPES = {"YouTubeVideo", "InstagramReel", "VideoObject"}
+def kind(o):
+    m = o.get("mainEntity")
+    return ((m.get("@type") if isinstance(m, dict) else None) or o.get("@type") or "")
+
+all_ids = [c["id"] for s in PICTURE_SECTIONS + STORIES + WATCHING for c in s[1]]
 assert len(all_ids) == len(set(all_ids)), "an item is listed in more than one section"
-for s_ in PICTURE_SECTIONS + STORIES:
-    assert s_[0] in INTROS, f"no intro for section: {s_[0]}"
+for s_ in PICTURE_SECTIONS:
+    assert s_[0] in INTROS["pictures"], f"no intro for section: {s_[0]}"
+for s_ in STORIES:
+    assert s_[0] in INTROS["reading"], f"no intro for section: {s_[0]}"
+    assert all(kind(by_id[c["id"]]) not in VIDEO_TYPES for c in s_[1]), f"a video sits in the reading story: {s_[0]}"
+for s_ in WATCHING:
+    assert s_[0] in INTROS["watching"], f"no intro for section: {s_[0]}"
+    assert all(kind(by_id[c["id"]]) in VIDEO_TYPES for c in s_[1]), f"a non-video sits in the watching story: {s_[0]}"
 
 # id -> title verification: READ THIS before trusting the build
 print("=== id→title verification ===")
 for oid, why in sorted(excluded_kind.items()):
     t = next((o.get("title", "") for o in week_all if o["id"] == oid), "")
     print("   EXCLUDED (%s): %s" % (why, re.sub(r"\s+", " ", t)[:70]))
-for title, items, *_ in PICTURE_SECTIONS + STORIES:
+for title, items, *_ in PICTURE_SECTIONS + STORIES + WATCHING:
     print(f"[{title}]")
     for c in items:
         o = by_id.get(c["id"])
@@ -255,9 +271,10 @@ def place(c):
 
 def section_html(title, items, eyebrow, unit, intro):
     parts = [c for c in (place(c) for c in items) if c]
+    u = unit[:-1] if len(parts) == 1 else unit
     return f'''
 <section class="story">
-  <div class="eyebrow">{esc(eyebrow)} · {esc(f"{WORDS[len(parts)]} {unit}")}</div>
+  <div class="eyebrow">{esc(eyebrow)} · {esc(f"{WORDS[len(parts)]} {u}")}</div>
   <h2>{esc(title)}</h2>
   <p class="intro">{esc(intro)}</p>
   <div class="grid">{" ".join(parts)}</div>
@@ -265,13 +282,17 @@ def section_html(title, items, eyebrow, unit, intro):
 
 sections_html, n_pic = [], 0
 for i, (title, items) in enumerate(PICTURE_SECTIONS):
-    h, n = section_html(title, items, f"Pictures · {ORD[i]}", "pictures", INTROS[title])
+    h, n = section_html(title, items, f"Pictures · {ORD[i]}", "pictures", INTROS["pictures"][title])
     sections_html.append(h); n_pic += n
 stories_html, n_read = [], 0
 for i, (title, items, top) in enumerate(STORIES):
     eyebrow = "Reading · top story" if top else f"Reading · {ORD[i - 1 if STORIES[0][2] else i]}"
-    h, n = section_html(title, items, eyebrow, "items", INTROS[title])
+    h, n = section_html(title, items, eyebrow, "items", INTROS["reading"][title])
     stories_html.append(h); n_read += n
+watching_html, n_watch = [], 0
+for i, (title, items) in enumerate(WATCHING):
+    h, n = section_html(title, items, f"Watching · {ORD[i]}", "videos", INTROS["watching"][title])
+    watching_html.append(h); n_watch += n
 
 placed = len(used)
 html = f'''<!DOCTYPE html>
@@ -329,20 +350,27 @@ html = f'''<!DOCTYPE html>
   <header class="masthead">
     <p class="kicker">Issue No. {N} &nbsp;·&nbsp; Week of {WEEK} &nbsp;·&nbsp; From your MyMind saves</p>
     <h1>One Piece of MyMind</h1>
-    <p class="deck">One week of your saves, arranged into {WORDS[len(PICTURE_SECTIONS)]} picture themes and {WORDS[len(STORIES)]} reading stories. Nothing repeats, and nothing is here by accident.</p>
+    <p class="deck">One week of your saves, arranged into {WORDS[len(PICTURE_SECTIONS)]} picture themes, {WORDS[len(STORIES)]} reading stories and {WORDS[len(WATCHING)]} watching stories. Nothing repeats, and nothing is here by accident.</p>
   </header>
   {"".join(sections_html)}
 
   <section class="story">
     <div class="eyebrow">The reading · {WORDS[len(STORIES)]} stories</div>
     <h2>The reading</h2>
-    <p class="intro">The written side of the week: the articles and videos, grouped by what they share.</p>
+    <p class="intro">The written side of the week: the articles, pages and posts, grouped by what they share.</p>
     {"".join(stories_html)}
+  </section>
+
+  <section class="story">
+    <div class="eyebrow">The watching · {WORDS[len(WATCHING)]} stories</div>
+    <h2>The watching</h2>
+    <p class="intro">The video side of the week: YouTube videos and Instagram reels, grouped by what they share.</p>
+    {"".join(watching_html)}
   </section>
 
   <footer>
     Built from {len(week)} MyMind saves for the week &nbsp;·&nbsp; {pics} pictures and {textcards} text entries across {WORDS[len(PICTURE_SECTIONS)]} picture
-    themes and {WORDS[len(STORIES)]} reading stories, {placed} saves placed &nbsp;·&nbsp; pictures come from MyMind's own stored images and each page's
+    themes, {WORDS[len(STORIES)]} reading stories and {WORDS[len(WATCHING)]} watching stories, {placed} saves placed &nbsp;·&nbsp; pictures come from MyMind's own stored images and each page's
     own preview &nbsp;·&nbsp; <a href="../" style="color:var(--red-dim)">the archive</a> holds every issue.
   </footer>
 </div>
@@ -352,4 +380,4 @@ html = f'''<!DOCTYPE html>
 assert "access.mymind.com" not in html
 HTML_PATH.write_text(html, encoding="utf-8")
 print(f"\nHTML written: {HTML_PATH} ({HTML_PATH.stat().st_size} bytes)")
-print(f"pictures: {pics} | text entries: {textcards} | placed: {placed} of {len(week)} eligible saves, all from this week ({len(excluded_kind)} excluded as documents or linkless screenshots) | picture themes: {len(PICTURE_SECTIONS)} ({n_pic}) | reading stories: {len(STORIES)} ({n_read})")
+print(f"pictures: {pics} | text entries: {textcards} | placed: {placed} of {len(week)} eligible saves, all from this week ({len(excluded_kind)} excluded as documents or linkless screenshots) | picture themes: {len(PICTURE_SECTIONS)} ({n_pic}) | reading stories: {len(STORIES)} ({n_read}) | watching stories: {len(WATCHING)} ({n_watch})")
