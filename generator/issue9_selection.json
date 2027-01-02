@@ -1,0 +1,827 @@
+{
+ "pictures": [
+  {
+   "title": "All red",
+   "items": [
+    {
+     "id": "00000001To00O5amf2q2kM",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5amf2q2kM.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aXLa6dmE",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aXLa6dmE.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O5boWGU6s0",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5boWGU6s0.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O5c6xhD9M4",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5c6xhD9M4.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5c60WQIQU",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5c60WQIQU.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5c612dwic",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5c612dwic.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5c6HufKw0",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5c6HufKw0.webp"
+     ],
+     "crop": "fit"
+    }
+   ]
+  },
+  {
+   "title": "Night watch",
+   "items": [
+    {
+     "id": "00000001To00O5ckxwYlQk",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5ckxwYlQk.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5cr0Falry",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5cr0Falry.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5anrGbfS8",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5anrGbfS8.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5as3X1rCo",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5as3X1rCo.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Impossible worlds",
+   "items": [
+    {
+     "id": "00000001To00O5a95FZAWs",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5a95FZAWs.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O5a9HWB8TS",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5a9HWB8TS.webp"
+     ],
+     "crop": "fit"
+    },
+    {
+     "id": "00000001To00O5aOndS4lq",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aOndS4lq.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hands at work",
+   "items": [
+    {
+     "id": "00000001To00O5aA7WQ0Vi",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O5aA7WQ0Vi_x1.jpg",
+      "media/00000001To00O5aA7WQ0Vi_x2.jpg",
+      "media/00000001To00O5aA7WQ0Vi_x3.jpg",
+      "media/00000001To00O5aA7WQ0Vi_x4.jpg"
+     ],
+     "note": "The card shows four of the post\u2019s pictures."
+    },
+    {
+     "id": "00000001To00O5aJ6iDaa4",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O5aJ6iDaa4_x1.jpg",
+      "media/00000001To00O5aJ6iDaa4_x2.jpg",
+      "media/00000001To00O5aJ6iDaa4_x3.jpg",
+      "media/00000001To00O5aJ6iDaa4_x4.jpg"
+     ],
+     "note": "The card shows four of the post\u2019s pictures."
+    },
+    {
+     "id": "00000001To00O5cvBGQWoE",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O5cvBGQWoE_x1.jpg",
+      "media/00000001To00O5cvBGQWoE_x2.jpg",
+      "media/00000001To00O5cvBGQWoE_x3.jpg",
+      "media/00000001To00O5cvBGQWoE_x4.jpg"
+     ],
+     "note": "The card shows four of the post\u2019s pictures."
+    }
+   ]
+  },
+  {
+   "title": "Wearing the next thing",
+   "items": [
+    {
+     "id": "00000001To00O5aA5tchsA",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O5aA5tchsA_x1.jpg",
+      "media/00000001To00O5aA5tchsA_x2.jpg",
+      "media/00000001To00O5aA5tchsA_x3.jpg",
+      "media/00000001To00O5aA5tchsA_x4.jpg"
+     ],
+     "note": "The card shows four of the post\u2019s pictures."
+    },
+    {
+     "id": "00000001To00O5b7wTvD6U",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O5b7wTvD6U_x1.jpg",
+      "media/00000001To00O5b7wTvD6U_x2.jpg",
+      "media/00000001To00O5b7wTvD6U_x3.jpg",
+      "media/00000001To00O5b7wTvD6U_x4.jpg"
+     ],
+     "note": "The card shows four of the post\u2019s pictures."
+    },
+    {
+     "id": "00000001To00O5anxHONLq",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O5anxHONLq_x1.jpg",
+      "media/00000001To00O5anxHONLq_x2.jpg"
+     ],
+     "note": "The card shows both pictures of the post."
+    },
+    {
+     "id": "00000001To00O5cyLFPHIk",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O5cyLFPHIk_x1.jpg",
+      "media/00000001To00O5cyLFPHIk_x2.jpg",
+      "media/00000001To00O5cyLFPHIk_x3.jpg",
+      "media/00000001To00O5cyLFPHIk_x4.jpg"
+     ],
+     "note": "The card shows four of the post\u2019s pictures."
+    },
+    {
+     "id": "00000001To00O5bIVzZ4SQ",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O5bIVzZ4SQ_x1.jpg",
+      "media/00000001To00O5bIVzZ4SQ_x2.jpg",
+      "media/00000001To00O5bIVzZ4SQ_x3.jpg",
+      "media/00000001To00O5bIVzZ4SQ_x4.jpg"
+     ],
+     "note": "The card shows four of the collection\u2019s jackets."
+    },
+    {
+     "id": "00000001To00O59ZZNYDS0",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59ZZNYDS0.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Carried forward",
+   "items": [
+    {
+     "id": "00000001To00O5c5W4AgeY",
+     "layout": "grid",
+     "src": [
+      "media/00000001To00O5c5W4AgeY_x1.jpg",
+      "media/00000001To00O5c5W4AgeY_x2.jpg",
+      "media/00000001To00O5c5W4AgeY_x3.jpg",
+      "media/00000001To00O5c5W4AgeY_x4.jpg"
+     ],
+     "note": "The card shows four of the post\u2019s pictures."
+    },
+    {
+     "id": "00000001To00O5aXbgpjWg",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aXbgpjWg_x1.jpg"
+     ],
+     "note": "The card shows the post\u2019s picture."
+    },
+    {
+     "id": "00000001To00O5ckwwOSYM",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5ckwwOSYM.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5a9JWv3b2",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5a9JWv3b2.webp"
+     ]
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "The keepers",
+   "items": [
+    {
+     "id": "00000001To00O5bqnWu4xy",
+     "layout": "single"
+    },
+    {
+     "id": "00000001To00O5bqptYrw4",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bqptYrw4.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5bqqdUzzG",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bqqdUzzG.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5axVzqktG",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5axVzqktG.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5bB8WX8T6",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bB8WX8T6_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5cyQClfRS",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5cyQClfRS.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Museums and monuments",
+   "items": [
+    {
+     "id": "00000001To00O5aTTGgdwc",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aTTGgdwc.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aUyCS9ig",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aUyCS9ig.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aUKlemas",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aUKlemas.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aVYllJVm",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aVYllJVm.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aTM4oqGI",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aTM4oqGI.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5c5ZYDhPW",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5c5ZYDhPW.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O59ZNAkQwM",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59ZNAkQwM.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Seasons and rituals",
+   "items": [
+    {
+     "id": "00000001To00O59ZYupVfy",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59ZYupVfy.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5a02q1bXO",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5a02q1bXO.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5a02HVQv6",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5a02HVQv6.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aUOmhViE",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aUOmhViE.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5anmHf5ba",
+     "layout": "single"
+    }
+   ]
+  },
+  {
+   "title": "Can you trust what you see",
+   "items": [
+    {
+     "id": "00000001To00O59ZMfiyCA",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59ZMfiyCA.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5btYVMoX6",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5btYVMoX6_og.png"
+     ]
+    },
+    {
+     "id": "00000001To00O59YZdooMg",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O59YZdooMg.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5cwnHrEPe",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5cwnHrEPe.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AI everywhere, all at once",
+   "items": [
+    {
+     "id": "00000001To00O5aOAJ3xjG",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aOAJ3xjG.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5bdTfjq1y",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bdTfjq1y.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aUBSUqaI",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aUBSUqaI.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5avOyR6Rq",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5avOyR6Rq.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Big models, small machines",
+   "items": [
+    {
+     "id": "00000001To00O5bl65MmbK",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bl65MmbK.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5bCYFqwpO",
+     "layout": "single"
+    },
+    {
+     "id": "00000001To00O5cqA89EK4",
+     "layout": "single"
+    },
+    {
+     "id": "00000001To00O5bJe3m2uQ",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bJe3m2uQ.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aXm8gHq8",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aXm8gHq8.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5c9p7H6Mg",
+     "layout": "single"
+    },
+    {
+     "id": "00000001To00O5bJrHnxWo",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bJrHnxWo.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tools for making things look good",
+   "items": [
+    {
+     "id": "00000001To00O5aYyKl0NG",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aYyKl0NG.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aV2Fjr6E",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aV2Fjr6E_og.png"
+     ]
+    },
+    {
+     "id": "00000001To00O5bmhTwrCg",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bmhTwrCg.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aXhOr408",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aXhOr408.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5akQ0xeSY",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5akQ0xeSY_ig.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Small sharp tools",
+   "items": [
+    {
+     "id": "00000001To00O5anbMJxv2",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5anbMJxv2_og.png"
+     ]
+    },
+    {
+     "id": "00000001To00O5b8yq6zEk",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5b8yq6zEk_og.png"
+     ]
+    },
+    {
+     "id": "00000001To00O5btQW10BO",
+     "layout": "row",
+     "src": [
+      "media/00000001To00O5btQW10BO_x1.jpg",
+      "media/00000001To00O5btQW10BO_x2.jpg"
+     ],
+     "note": "The card shows both pictures of the post."
+    },
+    {
+     "id": "00000001To00O5cmn45Mas",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5cmn45Mas_og.png"
+     ]
+    },
+    {
+     "id": "00000001To00O5c2GU1PDa",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5c2GU1PDa_og.png"
+     ]
+    },
+    {
+     "id": "00000001To00O5aXMwxOiA",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aXMwxOiA.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The funny pages",
+   "items": [
+    {
+     "id": "00000001To00O5a04rVFoA",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5a04rVFoA.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5bAKZHbj2",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bAKZHbj2_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5c8hd9big",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5c8hd9big_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5bBoVo0uI",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bBoVo0uI_ig.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Out with the year",
+   "items": [
+    {
+     "id": "00000001To00O5cktqKYPC",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5cktqKYPC.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5cyMFRtcY",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5cyMFRtcY.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O59ZN6u4Ra",
+     "layout": "single"
+    },
+    {
+     "id": "00000001To00O5cBdCJGrS",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5cBdCJGrS_x1.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5bUB3UpSU",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bUB3UpSU.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5aulY1RiU",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aulY1RiU.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Frank Ocean, quietly",
+   "items": [
+    {
+     "id": "00000001To00O5aSoBTdjq",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aSoBTdjq.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5bB6zbY0U",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bB6zbY0U_ig.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words to keep",
+   "items": [
+    {
+     "id": "00000001To00O5ckElmvkc",
+     "layout": "single"
+    }
+   ]
+  }
+ ],
+ "top": 0,
+ "cover": "00000001To00O5amf2q2kM",
+ "watching": [
+  {
+   "title": "Voices carried forward",
+   "items": [
+    {
+     "id": "00000001To00O5al2Vxgly",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5al2Vxgly_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5aO7INRyo",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5aO7INRyo.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The season, sung",
+   "items": [
+    {
+     "id": "00000001To00O5at9c5ix2",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5at9c5ix2.webp"
+     ]
+    },
+    {
+     "id": "00000001To00O5bAWhVxks",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bAWhVxks_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5avhsklVu",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5avhsklVu_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5avoLLVRe",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5avoLLVRe_ig.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Made by hand",
+   "items": [
+    {
+     "id": "00000001To00O5av7Sz9Ic",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5av7Sz9Ic_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5bBw89O5a",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bBw89O5a_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5bBFOHVUA",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bBFOHVUA_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5avfHyxZS",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5avfHyxZS_ig.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Play and make",
+   "items": [
+    {
+     "id": "00000001To00O5a5aAwQF2",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5a5aAwQF2_yt.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5bBf1OSnS",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bBf1OSnS_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5bARpN7oI",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bARpN7oI_ig.jpg"
+     ]
+    },
+    {
+     "id": "00000001To00O5bAMtepbi",
+     "layout": "single",
+     "src": [
+      "media/00000001To00O5bAMtepbi.webp"
+     ]
+    }
+   ]
+  }
+ ]
+}
